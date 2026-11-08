@@ -19,10 +19,10 @@ http://IP:8001/1:0:19:7539:426:1:C00000:0:0:0:
 http://IP:8001/1:0:19:78B6:3EC:1:C00000:0:0:0:
 #EXTINF:-1 tvg-id="morig" tvg-logo="https://www.sciurus.tel/logos/M%20Originales.png" group-title="ES",M+ Originales
 http://IP:8001/1:0:19:750C:420:1:C00000:0:0:0:
-#EXTINF:-1 tvg-id="terror" tvg-logo="https://www.sciurus.tel/logos/M%20Terror.png" group-title="ES",M+ Terror
-http://IP:8001/1:0:1:7885:414:1:C00000:0:0:0:
 #EXTINF:-1 tvg-id="mdoc" tvg-logo="https://www.sciurus.tel/logos/M%20Documentales.png" group-title="ES",M+ Documentales
 http://IP:8001/1:0:19:78BE:3EC:1:C00000:0:0:0:
+#EXTINF:-1 tvg-id="terror" tvg-logo="https://www.sciurus.tel/logos/M%20Terror.png" group-title="ES",M+ Terror
+http://IP:8001/1:0:1:7885:414:1:C00000:0:0:0:
 #EXTINF:-1 tvg-id="mroma" tvg-logo="https://www.sciurus.tel/logos/M%20Romance.png" group-title="ES",M+ Romance
 http://IP:8001/1:0:1:7696:41E:1:C00000:0:0:0:
 #EXTINF:-1 tvg-id="mclas" tvg-logo="https://www.sciurus.tel/logos/M%20Clasicos.png" group-title="ES",M+ Clásicos
