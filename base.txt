@@ -11,6 +11,8 @@ http://IP:8001/1:0:1:7792:424:1:C00000:0:0:0:
 http://IP:8001/1:0:1:778C:424:1:C00000:0:0:0:
 #EXTINF:-1 tvg-id="sexta" tvg-logo="https://www.sciurus.tel/logos/La%20Sexta.png" group-title="ES",La Sexta
 http://IP:8001/1:0:1:769E:41E:1:C00000:0:0:0:
+#EXTINF:-1 tvg-id="septim" tvg-logo="https://www.sciurus.tel/logos/NoLogo.png" group-title="ES",La Séptima
+http://IP:8001/1:0:19:109F:3EE:1:C00000:0:0:0:
 #EXTINF:-1 tvg-id="mplus" tvg-logo="https://www.sciurus.tel/logos/Movistar%20Plus.png" group-title="ES",Movistar Plus
 http://IP:8001/1:0:19:749A:41C:1:C00000:0:0:0:
 #EXTINF:-1 tvg-id="mv1" tvg-logo="https://www.sciurus.tel/logos/M%20Estrenos.png" group-title="ES",M+ Estrenos
@@ -254,4 +256,4 @@ http://IP:8001/1:0:1:77C0:40A:1:C00000:0:0:0:
 #EXTINF:-1 tvg-logo="https://www.sciurus.tel/logos/Playboy%20TV.png" group-title="ES",Playboy TV
 http://IP:8001/1:0:1:778B:424:1:C00000:0:0:0:
 
-# Canales generados automáticamente: 127 | Omitidos: 0
+# Canales generados automáticamente: 128 | Omitidos: 0
