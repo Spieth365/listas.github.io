@@ -23,10 +23,6 @@ http://IP:8001/1:0:19:78B6:3EC:1:C00000:0:0:0:
 http://IP:8001/1:0:19:750C:420:1:C00000:0:0:0:
 #EXTINF:-1 tvg-id="mdoc" tvg-logo="https://www.sciurus.tel/logos/M%20Documentales.png" group-title="ES",M+ Documentales
 http://IP:8001/1:0:19:78BE:3EC:1:C00000:0:0:0:
-#EXTINF:-1 tvg-id="terror" tvg-logo="https://www.sciurus.tel/logos/M%20Terror.png" group-title="ES",M+ Terror
-http://IP:8001/1:0:1:7885:414:1:C00000:0:0:0:
-#EXTINF:-1 tvg-id="mroma" tvg-logo="https://www.sciurus.tel/logos/M%20Romance.png" group-title="ES",M+ Romance
-http://IP:8001/1:0:1:7696:41E:1:C00000:0:0:0:
 #EXTINF:-1 tvg-id="mclas" tvg-logo="https://www.sciurus.tel/logos/M%20Clasicos.png" group-title="ES",M+ Clásicos
 http://IP:8001/1:0:19:78BF:3EC:1:C00000:0:0:0:
 #EXTINF:-1 tvg-id="cpacci" tvg-logo="https://www.sciurus.tel/logos/M%20Accion.png" group-title="ES",M+ Acción
@@ -256,4 +252,4 @@ http://IP:8001/1:0:1:77C0:40A:1:C00000:0:0:0:
 #EXTINF:-1 tvg-logo="https://www.sciurus.tel/logos/Playboy%20TV.png" group-title="ES",Playboy TV
 http://IP:8001/1:0:1:778B:424:1:C00000:0:0:0:
 
-# Canales generados automáticamente: 128 | Omitidos: 0
+# Canales generados automáticamente: 126 | Omitidos: 0
